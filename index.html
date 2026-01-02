@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+   <title>Sneha Stationary Solutions - Home Page</title>
+   <meta name="keywords" content="">
+<link rel="canonical" href="">
+<meta name="description" content="">
+<meta property="og:title" content="">
+<meta property="og:description" content="">
+<meta property="og:image" content="">
+<meta property="og:url" content="">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="">
+
+   <link href="https://unpkg.com/tailwindcss@^1.0/dist/tailwind.min.css" rel="stylesheet">
+   <link rel="stylesheet" href="assets/css/style.css">
+   <link rel="stylesheet" href="assets/css/slider.css">
+   <link rel="stylesheet" href="assets/css/testimonial.css">
+  <link rel="icon" type="image/x-icon" href="assets/img/companyLogo.svg">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body>
+      <nav class="navbar" role="navigation">
+    <div class="logo">
+     <a href="./" class="text-2xl" aria-label="company logo">
+        <img src="assets/img/companyLogo.svg" alt="Company logo"/>
+    </a>
+    </div>
+    <div class="menu">
+    <a href="./" class="nav-link active m-4">Home</a>
+      <a href="categories/" class="nav-link m-4" >Categories</a>
+    <a href="contactUs/" class="nav-link m-4">Contact Us</a>
+
+    </div>
+     <div class="contact-quick flex justify-center align-items-center m-4">
+   <img src="assets/img/telephone.svg" alt="phone icon"/>&nbsp;<a href="tel:+919318332967" target="_blank" class="nav-link">+919318332967</a></div>
+
+<div class="hamburger pr-2" id="hamburger">
+  <img src="assets/img/hamburgerWhite.svg" alt="hamburger icon for small screen" class="icon hamburger-icon" />
+  <img src="assets/img/closeWhite.svg" alt="close icon for small screen" class="icon close-icon" style="display: none;" />
+</div>
+</nav>
+ <div class="sidebar " id="sidebar">
+    <a href="./" class="nav-link active">Home</a>
+    <a href="categories/" class="nav-link" >Categories</a>
+    <a href="contactUs/" class="nav-link">Contact Us</a>
+        <span class="flex" id="social-container"></span>
+  </div>
+        <div class="home-image" id="banner">
+          <img
+            class=""
+            src="assets/img/homePageBanner.webp"
+            alt="Home page banner"
+            tabindex="0"
+          />
+        </div>
+    
+      <div class="aboutUs flex p-4">
+        <div class="p-8 about-box flex justify-center align-items-center"> 
+                    <img src="assets/img/about1.webp" class="" tabindex="0">
+                   </div>
+                      <div class="p-4 flex  about-box flex-col justify-center items-center" aria-labelledby="about-heading" aria-describedby="about-des">
+                     <h2 class="text-4xl text-center mt-4" tabindex="0" id="about-heading">About Us</h2>
+                     <p class="text-center mt-4" tabindex="0" id="about-des">
+<b> Sneha Stationery Solutions</b> is your one-stop destination for premium stationery and sports products. Founded with a vision to deliver quality, variety, and value, we cater to educational institutions, corporate offices, retailers, and individuals with a wide array of essential stationery and customized solutions.
+                     </p>
+                     <p class="text-center mt-4" tabindex="0">
+Under our exclusive brand <b>Sneha Sports™</b>, we are proud manufacturers and suppliers of high-performance sports products. From custom-designed <b>badminton kits </b> to <b>personalized t-shirts </b> and  <b>trousers</b>, we ensure quality craftsmanship, durability, and comfort.
+                     </p>
+                     <p class="text-center mt-4" tabindex="0">With a focus on customer satisfaction and innovation, we continuously strive to serve you better through our expanding product range and dedicated service.
+</p>
+<p class="text-center mt-4" tabindex="0">Visit our official website  www.snehastationerysolutions.com to explore and order directly.
+</p>
+                     </div>
+</div>
+  <h2 class="text-4xl text-center mt-4 " tabindex="0">Categories</h2> 
+  <p class="text-center px-16 py-4">Explore our wide range of quality products in Sports and Stationery. From essential school and office supplies to top-notch sports gear, we have everything you need to stay prepared, active, and organized.</p>
+
+  <h2 class="text-2xl text-center font-semibold ml-8 mt-4" tabindex="0">Sports</h2>
+ <div class="slider-container">
+     <p class="btn-test arrow arrow-left"  id="prevBtn"><i class="fa-solid fa-chevron-left"></i></p>
+    <div class="slider-track" id="sliderTrack"></div>
+    <p class="btn-test arrow arrow-right"  id="nextBtn"><i class="fa-solid fa-chevron-right"></i></p>
+  </div>
+  <h2 class="text-2xl text-center font-semibold ml-8 mt-4" tabindex="0">Stationary</h2>
+ <div id="stationary-card-container">
+
+  </div>
+ <div class="slider-container1">
+   <p class="btn-test arrow arrow-left1"  id="prevBtn1"><i class="fa-solid fa-chevron-left"></i></p>
+   
+    <div class="slider-track1" id="sliderTrack1"></div>
+      <p class="btn-test arrow arrow-right1"  id="nextBtn1"><i class="fa-solid fa-chevron-right"></i></p>
+  </div>
+<!-- testimonial start -->
+ <h2 class="text-4xl text-center mt-4" tabindex="0">Testimonials</h2>
+ <div class="div" tabindex="0">
+<div class="testimonial-container p-3" tabindex="0">
+  <div class="btn-test" id="btn-prev-test"><i class="fa-solid fa-chevron-left"></i></div>
+  <div class="btn-test" id="btn-next-test"><i class="fa-solid fa-chevron-right"></i></div>
+  <div class="stars">
+    <i class="fa-solid fa-star"></i>
+    <i class="fa-solid fa-star"></i>
+    <i class="fa-solid fa-star"></i>
+    <i class="fa-solid fa-star"></i>
+    <i class="fa-solid fa-star"></i>
+  </div>
+  <p class="testimonial" tabindex="0">
+  </p>
+  <div class="user">
+    <img src="assets/img/user.svg" alt="user" class="user-image" />
+    <div class="user-details text-center" tabindex="0">
+      <h4 class="username"></h4>
+      <p class="role">Noida,UP</p>
+    </div>
+  </div>
+  <div class="progress-dots" id="progress-dots"></div>
+</div>
+</div>
+<p onclick="topFunction()" id="myBtn" title="Go to top"><i class="fa-solid fa-arrow-up"></i></p>
+
+<div id="footer-container"></div>
+
+ <script>
+       fetch('footer.html')
+      .then(response => response.text())
+      .then(data => {
+        document.getElementById('footer-container').innerHTML = data;
+      })
+      .catch(error => console.error('Error loading navbar:', error));
+    </script>
+ <script>
+       fetch('../socialMedia.html')
+      .then(response => response.text())
+      .then(data => {
+        document.getElementById('social-container').innerHTML = data;
+      })
+      .catch(error => console.error('Error loading navbar:', error));
+    </script>
+<script src="./home/testimonial.js"></script>
+<script src="./home/sportSlider.js"></script>
+<script src="./home/stationarySlider.js"></script>
+<script src="assets/js/script.js"></script>
+</body>
+</html>

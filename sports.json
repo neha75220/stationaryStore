@@ -1,0 +1,214 @@
+{
+  "Badminton": {
+    "name": "Badminton",
+   "image":"../assets/img/badminton.webp",
+    "description": "Elevate your game with this high-performance badminton racket designed for power, speed, and precision. Whether you're a beginner or an advanced player, this racket offers the balance of strength.",
+    "varieties": [
+      {
+        "name": "Heavyweight Badminton",
+       "image":"../../assets/img/bats/badminton.webp",
+        "description": "Heavyweight badminton racket built for powerful smashes and solid defense. Delivers maximum impact and stability, ideal for aggressive players seeking strength and dominance on court."
+      },
+      {
+        "name": "Premium-Grade Badminton",
+       "image":"../../assets/img/bats/professtional.webp",
+        "description": "Professional-grade badminton racket engineered for elite performance. Offers exceptional precision, speed, and power, crafted with advanced materials for serious players demanding top-tier quality and control."
+      }
+    ]
+  },
+  "Cricket Bat": {
+    "name": "Cricket Bat",
+     "image":"../assets/img/BatDsc.webp",
+    "description": "Crafted from premium willow, this cricket bat offers perfect balance, thick edges, and a comfortable grip—ideal for powerful shots and professional-level performance.",
+    "varieties": [
+      {
+        "name": "Leather Bat",
+          "image":"../../assets/img/bats/leatherBat.webp",
+        "description": "Premium leather bat designed for durability and strong grip. Ideal for training and matches, offering excellent control, power, and a comfortable swing experience."
+      },
+      {
+        "name": "Tennis Bat",
+         "image":"../../assets/img/bats/tennisBat.webp",
+        "description": "High-performance tennis bat crafted for precision and power. Features a balanced design, strong grip, and durable frame—perfect for players seeking control and speed."
+      },
+      {
+        "name": "PVC/Plastic Bat",
+          "image":"../../assets/img/bats/pvcBat.webp",
+        "description": "Durable PVC/plastic bat ideal for beginners and casual play. Lightweight, weather-resistant design offers easy handling, making it perfect for training and recreational use."
+      },
+      {
+        "name": "Lightweight Bat",
+         "image":"../../assets/img/bats/lightBat.webp",
+        "description": "Lightweight bat designed for speed and ease of use. Ideal for young players and beginners, offering better swing control and improved handling during play."
+      }
+    ]
+  },
+  "Batting Pad": {
+    "name": "Batting Pad",
+     "image":"../assets/img/battingPad.webp",
+    "description": "Lightweight and durable, these batting pads offer superior protection, comfort, and flexibility—ideal for long innings and confident performance at the crease.",
+    "varieties": [
+      {
+        "name": "High-density foam Batting Pad",
+         "image":"../../assets/img/bats/battingPad2.webp",
+        "description": "High-density foam batting pad delivers maximum protection and comfort. Lightweight design ensures mobility, while sturdy construction absorbs impact during intense cricket sessions. Ideal for all levels."
+      }    ]
+  },
+  "Batting Gloves": {
+    "name": "Batting Gloves",
+     "image":"../assets/img/battingGloves.webp",
+    "description": "Designed for comfort and protection, these batting gloves feature breathable material, reinforced fingers, and superior grip—perfect for confident, blister-free performance at the crease.",
+    "varieties": [
+      {
+        "name": "Youth Batting Gloves",
+          "image":"../../assets/img/gloves/youngGloves.webp",
+        "description": "Youth batting gloves designed for comfort and grip. Lightweight and breathable, they provide excellent protection and flexibility, perfect for young players developing their skills."
+      },
+      {
+        "name": "Adult Batting Gloves",
+         "image":"../../assets/img/gloves/adultGloves.webp",
+        "description": "Adult batting gloves offering superior grip and protection. Made with breathable materials and cushioned padding for comfort, designed to enhance performance during intense gameplay."
+      }
+    ]
+  },
+  "Abdomen Guard": {
+    "name": "Abdomen Guard",
+     "image":"../assets/img/abdonal.webp",
+    "description": "This high-impact abdomen guard offers essential protection, secure fit, and comfort—designed to shield against impact while allowing unrestricted movement during intense play.",
+    "varieties": [
+      {
+        "name": "Men's, Youth Abdomen Guard",
+          "image":"../../assets/img/gaurd/abdonal1.webp",
+        "description": "Men’s and youth abdomen guard providing reliable protection and comfort. Ergonomically designed with durable materials to ensure safety and a secure fit during intense sports activities."
+      },
+      {
+        "name": "Junior Abdomen guard",
+         "image":"../../assets/img/gaurd/abdonal4.webp",
+        "description": "Junior abdomen guard designed for young players, offering lightweight protection and comfort. Ergonomic fit ensures safety and freedom of movement during active play."
+      }
+    ]
+  },
+  "Balls Leather/Tennis": {
+    "name": "Balls Leather/Tennis",
+     "image":"../assets/img/ball.webp",
+    "description": "Crafted from premium leather, this cricket ball offers excellent seam, bounce, and durability—ideal for professional matches, training, and long hours of consistent performance.",
+    "varieties": [
+      {
+        "name": "Red Leather Balls",
+          "image":"../../assets/img/ball/redBall.webp",
+        "description": "Red leather balls crafted for durability and consistent performance. Ideal for training and matches, offering excellent grip and a traditional feel on the field."
+      },
+      {
+        "name": "White Leather Balls",
+         "image":"../../assets/img/ball/whiteBall.webp",
+        "description": "White leather balls designed for smooth performance and durability. Perfect for matches and practice, offering consistent bounce and superior grip on various playing surfaces."
+      },
+      {
+        "name": "Soft Tennis Ball",
+          "image":"../../assets/img/ball/softTennisBall.webp",
+        "description": "Soft tennis ball designed for beginners and training. Offers reduced impact and slower speed, making it ideal for skill development and safe, enjoyable play."
+      }
+    ]
+  },
+  "Table Tennis Table": {
+    "name": "Table Tennis Table",
+     "image":"../assets/img/tableTennis.webp",
+    "description": "Durable and foldable, this table tennis table features a smooth playing surface, strong frame, and easy setup—perfect for homes, clubs, or recreational centers.",
+    "varieties": [
+      {
+        "name": "Indoor Table Tennis Table",
+          "image":"../../assets/img/table/indoorTable.webp",
+        "description": "Indoor table tennis table designed for smooth play and durability. Compact and easy to set up, perfect for home or recreational indoor use."
+      }    ]
+  },
+  "TT Racket": {
+    "name": "TT Racket",
+     "image":"../../assets/img/ttRacket.webp",
+    "description": "This lightweight TT racket offers superior grip, balanced control, and spin-friendly rubber—perfect for beginners to intermediate players seeking precision and speed in every shot.",
+    "varieties": [
+      
+      {
+        "name": "Smooth TT Racket",
+         "image":"../../assets/img/racket/smoothRacket.webp",
+        "description": "Smooth table tennis racket offers excellent speed and precision. Perfect for aggressive players aiming for powerful shots and consistent control during fast-paced matches."
+      }
+    ]
+  },
+ 
+  "Keeper Gloves": {
+    "name": "Keeper Gloves",
+     "image":"../assets/img/keeperGloves.webp",
+    "description": "Premium keeper gloves with superior grip, cushioning, and finger protection—designed for comfort and enhanced performance, perfect for all weather conditions and every level of play.",
+    "varieties": [
+      {
+        "name": "Padded Keeper Gloves",
+         "image":"../../assets/img/gloves/paddedGloves.webp",
+        "description": "Padded keeper gloves offer superior protection and cushioning. Designed for goalkeepers needing enhanced comfort, impact resistance, and secure grip during intense matches."
+      }
+    ]
+  },
+  "Helmet": {
+    "name": "Helmet",
+     "image":"../assets/img/helmet.webp",
+    "description": "Durable sports helmet with impact-resistant shell, adjustable straps, and cushioned interior—offering maximum protection and comfort for cricket, cycling, or other high-impact activities.",
+    "varieties": [
+      {
+        "name": "Cricket helmet",
+          "image":"../../assets/img/helmet/cricketHelmet.webp",
+        "description": "Cricket helmet designed for maximum safety and comfort. Features sturdy construction, adjustable fit, and protective grill to shield against high-impact balls during play."
+      }
+    ]
+  },
+  "Basket Ball": {
+    "name": "Basket Ball",
+     "image":"../assets/img/basketBall.webp",
+    "description": "High-quality basketball with durable outer material, excellent grip, and optimal bounce—perfect for indoor and outdoor play, training, and competitive games at all skill levels.",
+    "varieties": [
+      {
+        "name": "Indoor Basket Ball",
+          "image":"../../assets/img/basketBall/indoorBasket.webp",
+        "description": "Indoor basketball designed for smooth court play. Features durable construction and excellent grip, perfect for consistent bounce and control during fast-paced indoor games."
+      },
+      {
+        "name": "Outdoor Basket Ball",
+         "image":"../../assets/img/basketBall/outdoorBasket.webp",
+        "description": "Outdoor basketball built with rugged materials for durability. Offers excellent grip and weather resistance, perfect for rough surfaces and extended play in outdoor courts."
+      }    ]
+  },
+  "Volleyball": {
+    "name": "Volleyball",
+     "image":"../assets/img/volleyBall.webp",
+    "description": "Durable volleyball with soft, textured surface for better grip, excellent air retention, and consistent bounce—ideal for indoor and outdoor games, training, and competitive play.",
+    "varieties": [
+   
+      {
+        "name": "Synthetic leather Volleyball",
+         "image":"../../assets/img/ball/syntheticVolley.webp",
+        "description": "Synthetic leather volleyball provides durability and a soft feel. Ideal for indoor and outdoor use, delivering consistent bounce and superior grip for competitive play."
+      }
+    ]
+  },
+  "Shuttlecock": {
+    "name": "Shuttlecock",
+     "image":"../assets/img/shuttleCock.webp",
+    "description": "High-quality shuttlecock with durable feathers and cork base, offering excellent flight stability and consistent speed—perfect for training, casual play, and competitive badminton matches.",
+    "varieties": [
+      {
+        "name": "Nylon (plastic) Shuttlecock",
+          "image":"../../assets/img/cocks/nylonCock.webp",
+        "description": "Nylon (plastic) shuttlecock offers long-lasting durability and stable flight. Ideal for practice and recreational play, providing consistent performance and resistance to wear and tear."
+      },
+      {
+        "name": "Feather  (plastic) Shuttlecock",
+         "image":"../../assets/img/cocks/featherCock.webp",
+        "description": "Feather (plastic) shuttlecock combines a feather-like flight with plastic durability. Designed for smooth, stable performance, ideal for intermediate to advanced recreational badminton play."
+      },
+      {
+        "name": "Cosco Shuttlecock",
+         "image":"../../assets/img/cocks/coscoCock.webp",
+        "description": "Cosco shuttlecock offers reliable flight stability and durability. Ideal for practice and matches, it delivers consistent performance for players of all skill levels."
+      }
+    ]
+  }
+}
+

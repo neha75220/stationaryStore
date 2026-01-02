@@ -1,0 +1,179 @@
+{
+  "Folders & Files": {
+    "name": "Folders & Files",
+   "image":"../assets/img/folder.webp",
+    "description": "Durable folders and files with sturdy construction, secure closures, and ample storage—ideal for organizing documents efficiently in offices, schools, and home workspaces.",
+    "varieties": [
+      
+      {
+        "name": "File folders",
+       "image":"../../assets/img/folder/fileFolder.webp",
+        "description": "File folders provide convenient document organization and easy access. Made from durable materials, ideal for home, office, or school use to keep papers neatly sorted."
+      },
+      {
+        "name": "Ring binders",
+       "image":"../../assets/img/folder/ringBinder.webp",
+        "description": "Ring binders offer secure document storage and easy organization. Featuring sturdy covers and metal rings, ideal for school, office, or project use. Reusable and durable."
+      },
+      {
+        "name": "Binder clips",
+       "image":"../../assets/img/folder/binderClip.webp",
+        "description": "Binder clips provide a strong hold for organizing papers without damage. Durable and reusable, perfect for office, school, or home use to keep documents secure."
+      }
+    ]
+  },
+  "Writing Instruments": {
+    "name": "Writing Instruments",
+   "image":"../assets/img/writting.jpg",
+    "description": "High-quality writing instruments offering smooth ink flow, comfortable grip, and stylish design—perfect for everyday use, office work, and creative projects.",
+    "varieties": [
+      {
+        "name": "Ballpoint pens",
+        "image":"../../assets/img/pens/pen.webp",
+        "description": "Ballpoint pens offer smooth, consistent writing with quick-drying ink. Comfortable grip and durable design make them ideal for everyday use at school, office, or home."
+      },
+      {
+        "name": "Gel pens",
+       "image":"../../assets/img/pens/gelPen.webp",
+        "description": "Gel pens deliver vibrant, smooth ink flow for precise writing and drawing. Comfortable grip and quick-drying formula make them perfect for creative and everyday use."
+      },
+      {
+        "name": "Pencil",
+       "image":"../../assets/img/pens/pencil.webp",
+        "description": "Pencils offer precise, erasable writing and sketching. Made with high-quality graphite for smooth performance, ideal for students, artists, and everyday note-taking."
+      },
+      {
+        "name": "Graphite pencils",
+       "image":"../../assets/img/pens/grafitePencil.webp",
+        "description": "Graphite pencils provide smooth, precise lines for writing and drawing. Available in various hardness grades, perfect for artists, students, and professionals alike."
+      },
+      {
+        "name": "Colored pencils",
+       "image":"../../assets/img/pens/colorPencil.webp",
+        "description": "Colored pencils deliver vibrant, blendable colors for artistic creativity. Smooth application and durable cores make them ideal for drawing, coloring, and craft projects."
+      },
+      {
+        "name": "Permanent markers",
+       "image":"../../assets/img/pens/permanentMarker.webp",
+        "description": "Permanent markers offer bold, long-lasting ink on various surfaces. Quick-drying and fade-resistant, ideal for labeling, crafting, and professional use. Durable and reliable."
+      },
+      {
+        "name": "Whiteboard markers",
+       "image":"../../assets/img/pens/marker.webp",
+        "description": "Whiteboard markers provide vibrant, easy-to-erase ink for clear presentations. Designed for smooth writing on whiteboards, perfect for classrooms, offices, and meetings."
+      },
+      {
+        "name": "Highlighters",
+       "image":"../../assets/img/pens/highlighter.webp",
+        "description": "Highlighters feature bright, translucent ink to emphasize text clearly. Quick-drying and smudge-resistant, ideal for studying, note-taking, and organizing important information."
+      },
+      {
+        "name": "Wax crayons",
+       "image":"../../assets/img/pens/cryons.webp",
+        "description": "Wax crayons offer vibrant colors with smooth application. Non-toxic and easy to use, perfect for kids’ art projects, coloring, and creative expression."
+      },
+      {
+        "name": "Oil pastels",
+       "image":"../../assets/img/pens/oilPastel.webp",
+        "description": "Oil pastels deliver rich, blendable colors with a creamy texture. Ideal for artists seeking vibrant, smooth application and versatile techniques in drawing and painting."
+      }
+    ]
+  },
+  "Cutting&Adhesives": {
+    "name": "Cutting & Adhesives",
+     "image":"../assets/img/cutting.jpg",
+    "description": "Reliable cutting tools and strong adhesives designed for precision, durability, and easy handling—ideal for crafting, office tasks, and everyday repairs.",
+    "varieties": [
+      {
+        "name": "Scissors, Paper cutters",
+          "image":"../../assets/img/craft/scissor.webp",
+        "description": "Scissors and paper cutters offer precise cutting for paper and crafts. Durable blades ensure clean, smooth cuts—ideal for office, school, and creative projects."
+      },
+      {
+        "name": "Liquid glue",
+         "image":"../../assets/img/craft/liquidGlue.webp",
+        "description": "Liquid glue offers strong, versatile bonding for various materials. Quick-drying and easy to apply, perfect for crafts, repairs, and school or office projects."
+      },
+      {
+        "name": "Tape (clear, masking, double-sided)",
+         "image":"../../assets/img/craft/tape.webp",
+        "description": "Clear, masking, and double-sided tapes provide reliable adhesion for various tasks. Versatile and easy to use, perfect for packaging, crafting, and everyday repairs."
+      },
+      {
+        "name": "Staplers",
+          "image":"../../assets/img/craft/stapler.webp",
+        "description": "Staplers offer efficient paper fastening with strong, secure staples. Durable and easy to use, ideal for office, school, and home organization needs."
+      }
+    ]
+  },
+  "Office&Desk Supplies": {
+    "name": " Office & Desk Supplies",
+     "image":"../assets/img/office/officeSupply.webp",
+    "description": "Premium stationery including pens, notebooks, and sticky notes designed for smooth writing and effective note-taking in office, school, or home settings.",
+    "varieties": [
+      {
+        "name": "Rulers",
+          "image":"../../assets/img/office/ruler.webp",
+        "description": "Rulers provide precise measurements and straight edges for drawing and cutting. Durable and lightweight, essential for school, office, and craft projects."
+      },
+      {
+        "name": "Erasers",
+         "image":"../../assets/img/office/eraser.webp",
+        "description": "Erasers effectively remove pencil marks without damaging paper. Soft and durable, perfect for students, artists, and everyday writing or drawing corrections."
+      },
+      {
+        "name": "Sharpeners",
+          "image":"../../assets/img/office/sharpener.webp",
+        "description": "Sharpeners provide quick, precise sharpening for pencils and colored pencils. Compact and easy to use, ideal for students, artists, and office use."
+      },
+      {
+        "name": "Basic calculators",
+         "image":"../../assets/img/office/calculator.webp",
+        "description": "Basic calculators offer easy, accurate calculations with essential functions. Compact and user-friendly, perfect for students, professionals, and everyday math tasks."
+      },
+      {
+        "name": "Label makers",
+          "image":"../../assets/img/office/labelMarker.webp",
+        "description": "Label makers create clear, durable labels for organization and identification. Easy to use with customizable options, ideal for home, office, and school environments."
+      }
+    ]
+  },
+  "Paper Products": {
+    "name": "Paper Products",
+     "image":"../assets/img/a4Paper.webp",
+    "description": "High-quality paper products including printing sheets, notebooks, and notepads—designed for smooth writing, clear printing, and everyday office or school use.",
+    "varieties": [
+      {
+        "name": "Spiral notebooks",
+          "image":"../../assets/img/paper/spiralNotebook.webp",
+        "description": "Spiral notebooks feature durable binding and smooth pages for easy writing. Ideal for note-taking, journaling, and organizing thoughts at school, work, or home."
+      },
+      {
+        "name": "Composition books",
+         "image":"../../assets/img/paper/compositionBook.webp",
+        "description": "Composition books offer sturdy binding and ruled pages for neat, organized writing. Perfect for schoolwork, journaling, and daily note-taking with a classic design."
+      },
+      {
+        "name": "Steno pads",
+          "image":"../../assets/img/paper/stenoPad.webp",
+        "description": "Steno pads feature compact design and ruled pages for shorthand and note-taking. Ideal for meetings, interviews, and quick writing tasks on the go."
+      },
+      {
+        "name": "A4 sheets",
+         "image":"../../assets/img/paper/a4Paper.webp",
+        "description": "A4 sheets provide high-quality, smooth paper for printing, writing, and copying. Versatile and standard-sized, ideal for office, school, and home use."
+      },
+      {
+        "name": "Ruled paper",
+          "image":"../../assets/img/paper/ruledPaper.webp",
+        "description": "Ruled paper features evenly spaced lines for neat handwriting and organization. Perfect for school notes, journaling, and professional documentation. Durable and easy to write on."
+      },
+      {
+        "name": "Mailing envelopes",
+         "image":"../../assets/img/paper/envelop.webp",
+        "description": "Mailing envelopes offer secure, durable protection for documents and parcels. Available in various sizes, ideal for personal and business correspondence or shipping needs."
+      }
+    ]
+  }
+}
+
